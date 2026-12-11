@@ -4,7 +4,7 @@ JSRLoader is a downloader for the online radio station JetSetRadio.live.
 
 ## How does it work?
 
-You'd expect most online radio stations to play songs server-side and stream that to you via an M3U playlist file. With JetSetRadio.live, that isn't the case. JSRL streams the songs *directly to you* as MP3 files and keeps track of song names by storing them in a JS array. While this makes things easier server-side, it also means that we can download the songs *directly from JSRL* for free! To accomplish this, we use `urllib.request` to download the array, and `requests` to download the songs.
+You'd expect most online radio stations to play songs server-side and stream that to you via an M3U playlist file. With JetSetRadio.live, that isn't the case. JSRL streams the songs *directly to you* as MP3 files and keeps track of song names by storing them in a JS array. While this makes things easier server-side, it also means that we can download the songs *directly from JSRL* for free! To accomplish this, we use [VeNoMouS/cloudscraper](https://github.com/venomous/cloudscraper) to download both the array and songs.
 
 ## Downloading and usage
 
