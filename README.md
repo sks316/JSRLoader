@@ -24,10 +24,12 @@ Songs will be downloaded into `[Clone directory]/Downloaded music/[Station name]
 
 For help with JSRLoader, please reach out to me either via the GitHub issue tracker or directly through one of the below channels.
 
-Discord: PrincessLillie#2523
+Discord: PrincessLillie
+
+[Bluesky](https://bsky.app/profile/lillie.is-extremely.gay)
+
+[Mastodon/Fediverse](https://yiff.life/@sks316)
 
 [Telegram](https://telegram.dog/PrincessLillie)
-
-[Twitter](https://twitter.com/Lillie2523)
 
 Email: sks316@mail.com
