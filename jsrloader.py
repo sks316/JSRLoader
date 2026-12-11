@@ -1141,7 +1141,7 @@ def ultraRemixesDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
     
 def kfadDL():
   #--Get list of songs from JSRL--#
@@ -1176,10 +1176,10 @@ def kfadDL():
     data = data.replace(";", '')
     data = data.replace('"', '')
     #--Save the file as data.txt--#
-    with open('data.txt', 'w') as f:
+    with open('data.txt', 'w', encoding='utf8') as f:
       f.write(data)
   #--Open data.txt--#
-  with open('data.txt', 'r') as data:
+  with open('data.txt', 'r', encoding='utf8') as data:
     for x in list(data):
       #--Make the file usable (again)--#
       song = x.replace("\n", '')
@@ -1216,7 +1216,7 @@ def kfadDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 def lofiDL():
   #--Get list of songs from JSRL--#
@@ -1246,10 +1246,10 @@ def lofiDL():
     data = data.replace(";", '')
     data = data.replace('"', '')
     #--Save the file as data.txt--#
-    with open('data.txt', 'w') as f:
+    with open('data.txt', 'w', encoding='utf8') as f:
       f.write(data)
   #--Open data.txt--#
-  with open('data.txt', 'r') as data:
+  with open('data.txt', 'r', encoding='utf8') as data:
     for x in list(data):
       #--Make the file usable (again)--#
       song = x.replace("\n", '')
@@ -1286,7 +1286,7 @@ def lofiDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 
 def elaquentDL():
@@ -1362,7 +1362,7 @@ def elaquentDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 
 
@@ -1434,7 +1434,7 @@ def olliekingDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 
 def toejamDL():
@@ -1509,7 +1509,7 @@ def toejamDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 def crazyTaxiDL():
   #--Get list of songs from JSRL--#
@@ -1583,7 +1583,7 @@ def crazyTaxiDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 
 def hoverDL():
@@ -1658,7 +1658,7 @@ def hoverDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 def butterfliesDL():
   #--Get list of songs from JSRL--#
@@ -1732,7 +1732,7 @@ def butterfliesDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 def revolutionDL():
   #--Get list of songs from JSRL--#
@@ -1802,7 +1802,7 @@ def revolutionDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
 
 def endOfDaysDL():
   #--Get list of songs from JSRL--#
@@ -1872,7 +1872,7 @@ def endOfDaysDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
     
 def garageDL():
   #--Get list of songs from JSRL--#
@@ -1942,7 +1942,7 @@ def garageDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  evenMoreStations()
     
 def spaceDL():
   #--Get list of songs from JSRL--#
@@ -2012,7 +2012,7 @@ def spaceDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
     
 def ganjahDL():
   #--Get list of songs from JSRL--#
@@ -2082,7 +2082,7 @@ def ganjahDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  evenMoreStations()
     
 def chiptunesDL():
   #--Get list of songs from JSRL--#
@@ -2112,10 +2112,10 @@ def chiptunesDL():
     data = data.replace(";", '')
     data = data.replace('"', '')
     #--Save the file as data.txt--#
-    with open('data.txt', 'w') as f:
+    with open('data.txt', 'w', encoding='utf8') as f:
       f.write(data)
   #--Open data.txt--#
-  with open('data.txt', 'r') as data:
+  with open('data.txt', 'r', encoding='utf8') as data:
     for x in list(data):
       #--Make the file usable (again)--#
       song = x.replace("\n", '')
@@ -2152,7 +2152,7 @@ def chiptunesDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  evenMoreStations()
     
 def retroRemixDL():
   #--Get list of songs from JSRL--#
@@ -2222,7 +2222,7 @@ def retroRemixDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  evenMoreStations()
     
 def classicalRemixDL():
   #--Get list of songs from JSRL--#
@@ -2292,31 +2292,31 @@ def classicalRemixDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  evenMoreStations()
     
 def bonafideBloomDL():
   #--Get list of songs from JSRL--#
-  url = "https://jetsetradio.live/radio/stations/bonafidebloom/~list.js"
+  url = "https://jetsetradio.live/radio/stations/mariecaeureka/~list.js"
   clearScreen()
   print()
   print(appver)
   print("-------------------------------------")
   print()
-  print("You wanted to download songs from station: BonafideBloom")
+  print("You wanted to download songs from station: Darling's Domain")
   print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
   print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
   print()
-  print("Getting list of songs to download...")
+  print("-------------------------------------")
+  print("/!\ NOTICE: All songs on this station were made by marieca eureka. Please support their music! https://www.bandlab.com/mariecaeureka")
+  print("-------------------------------------")
   print()
-  print("-------------------------------------")
-  print("/!\ NOTICE: All songs on this station were made by Bonafide Bloom. Please support their music! http://www.bonafidebloom.com/")
-  print("-------------------------------------")
+  print("Getting list of songs to download...")
   print()
   with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
     data = file.text
     data = data.replace("//Choose a name for the station", '')
-    data = data.replace('stationName = "bonafidebloom";', '')
+    data = data.replace('stationName = "mariecaeureka";', '')
     data = data.replace("//Add it to the array of stations", '')
     data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
     data = data.replace("//Define an array for tracks", '')
@@ -2336,20 +2336,20 @@ def bonafideBloomDL():
       #--Check if song name is blank--#
       if not song == '':
         #--Check if already downloaded--#
-        if not os.path.exists("Downloaded music/BonafideBloom/" + song + ".mp3"):
+        if not os.path.exists("Downloaded music/Darling's Domain/" + song + ".mp3"):
           #--Download the song--#
           print("Downloading " + song + "... Please be patient.")
           print()
-          song = "https://jetsetradio.live/radio/stations/bonafidebloom/" + song + ".mp3"
+          song = "https://jetsetradio.live/radio/stations/mariecaeureka/" + song + ".mp3"
           with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
               os.makedirs("Downloaded music/")
-            if not os.path.exists("Downloaded music/BonafideBloom"):
-              os.makedirs("Downloaded music/BonafideBloom")
+            if not os.path.exists("Downloaded music/Darling's Domain"):
+              os.makedirs("Downloaded music/Darling's Domain")
             #--Write the downloaded song to a file--#
-            with open("Downloaded music/BonafideBloom/" + song + '.mp3', 'wb') as end:
+            with open("Downloaded music/Darling's Domain/" + song + '.mp3', 'wb') as end:
               end.write(result.content)
           #--Print success message--#
           print("Successfully downloaded " + x)
@@ -2362,15 +2362,15 @@ def bonafideBloomDL():
   if os.path.exists("data.txt"):
     os.remove("data.txt")
   #--Print final success message--#
-  print("Successfully downloaded all songs from station: BonafideBloom")
+  print("Successfully downloaded all songs from station: Darling's Domain")
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  evenMoreStations()
     
 def veraFXDL():
   #--Get list of songs from JSRL--#
-  url = "https://jetsetradio.live/radio/stations/verafx/~list.js"
+  url = "https://jetsetradiofuture.live/radio/stations/verafx/~list.js"
   clearScreen()
   print()
   print(appver)
@@ -2380,11 +2380,12 @@ def veraFXDL():
   print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
   print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
   print()
-  print("Getting list of songs to download...")
-  print()
   print("-------------------------------------")
   print("/!\ NOTICE: All songs on this station were made by VeraFX. Please support their music! https://verafx.bandcamp.com/")
+  print("This station was removed from JSRL, and is instead being downloaded from a clone server at jetsetradiofuture.live.")
   print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
   print()
   with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
@@ -2414,7 +2415,7 @@ def veraFXDL():
           #--Download the song--#
           print("Downloading " + song + "... Please be patient.")
           print()
-          song = "https://jetsetradio.live/radio/stations/verafx/" + song + ".mp3"
+          song = "https://jetsetradiofuture.live/radio/stations/verafx/" + song + ".mp3"
           with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
@@ -2440,7 +2441,7 @@ def veraFXDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  evenMoreStations()
     
 def snowfiDL():
   #--Get list of songs from JSRL--#
@@ -2470,6 +2471,7 @@ def snowfiDL():
     data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
     data = data.replace(";", '')
     data = data.replace('"', '')
+    data = data.replace('}', '')
     #--Save the file as data.txt--#
     with open('data.txt', 'w') as f:
       f.write(data)
@@ -2511,7 +2513,7 @@ def snowfiDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  evenMoreStations()
     
 def mashradioDL():
   #--Get list of songs from JSRL--#
@@ -2525,11 +2527,11 @@ def mashradioDL():
   print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
   print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
   print()
-  print("Getting list of songs to download...")
-  print()
   print("-------------------------------------")
   print("/!\ NOTICE: This station was removed from JSRL, and is instead being downloaded from a clone server at jetsetradiofuture.live.")
   print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
   print()
   with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
@@ -2545,10 +2547,10 @@ def mashradioDL():
     data = data.replace(";", '')
     data = data.replace('"', '')
     #--Save the file as data.txt--#
-    with open('data.txt', 'w') as f:
+    with open('data.txt', 'w', encoding='utf8') as f:
       f.write(data)
   #--Open data.txt--#
-  with open('data.txt', 'r') as data:
+  with open('data.txt', 'r', encoding='utf8') as data:
     for x in list(data):
       #--Make the file usable (again)--#
       song = x.replace("\n", '')
@@ -2585,11 +2587,11 @@ def mashradioDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
     
 def djchidowDL():
   #--Get list of songs from JSRL--#
-  url = "https://jetsetradio.live/radio/stations/djchidow/~list.js"
+  url = "https://jetsetradiofuture.live/radio/stations/djchidow/~list.js"
   clearScreen()
   print()
   print(appver)
@@ -2601,6 +2603,7 @@ def djchidowDL():
   print()
   print("-------------------------------------")
   print("/!\ NOTICE: All songs on this station were made by DJ Chidow. Please support their music! https://chidowhouse-shop.bandcamp.com/")
+  print("This station was removed from JSRL, and is instead being downloaded from a clone server at jetsetradiofuture.live.")
   print("-------------------------------------")
   print()
   print("Getting list of songs to download...")
@@ -2633,7 +2636,7 @@ def djchidowDL():
           #--Download the song--#
           print("Downloading " + song + "... Please be patient.")
           print()
-          song = "https://jetsetradio.live/radio/stations/djchidow/" + song + ".mp3"
+          song = "https://jetsetradiofuture.live/radio/stations/djchidow/" + song + ".mp3"
           with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
@@ -2659,7 +2662,7 @@ def djchidowDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
     
 def futuregenDL():
   #--Get list of songs from JSRL--#
@@ -2734,7 +2737,808 @@ def futuregenDL():
   print()
   input("Please press ENTER to continue. ")
   #--Go back to start--#
-  gotoStart()
+  moreStations()
+    
+def turntablismDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradio.live/radio/stations/turntablism/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Turntablism")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "turntablism";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Turntablism/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradio.live/radio/stations/turntablism/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Turntablism"):
+              os.makedirs("Downloaded music/Turntablism")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Turntablism/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Turntablism")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  evenMoreStations()
+    
+def liquidDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradio.live/radio/stations/liquid/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Liquid")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "liquid";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Liquid/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradio.live/radio/stations/liquid/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Liquid"):
+              os.makedirs("Downloaded music/Liquid")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Liquid/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Liquid")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  evenMoreStations()
+    
+def adrenalineDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradio.live/radio/stations/adrenaline/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Adrenaline")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "adrenaline";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Adrenaline/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradio.live/radio/stations/adrenaline/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Adrenaline"):
+              os.makedirs("Downloaded music/Adrenaline")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Adrenaline/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Adrenaline")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  evenMoreStations()
+    
+def rainDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradio.live/radio/stations/rain/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Rain Vibes")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "rain";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Rain Vibes/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradio.live/radio/stations/rain/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Rain Vibes"):
+              os.makedirs("Downloaded music/Rain Vibes")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Rain Vibes/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Rain Vibes")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  evenMoreStations()
+    
+def brcDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradio.live/radio/stations/brc/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Bomb Rush Cyberfunk")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("-------------------------------------")
+  print("/!\ NOTICE: All songs on this station are from the game Bomb Rush Cyberfunk. Please support the original product!")
+  print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "brc";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Bomb Rush Cyberfunk/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradio.live/radio/stations/brc/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Bomb Rush Cyberfunk"):
+              os.makedirs("Downloaded music/Bomb Rush Cyberfunk")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Bomb Rush Cyberfunk/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Bomb Rush Cyberfunk")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  evenMoreStations()
+
+def sc5DL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradio.live/radio/stations/spacechannel5/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Space Channel 5")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("-------------------------------------")
+  print("/!\ NOTICE: All songs on this station are from the game series Space Channel 5. Please support the original products!")
+  print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "spacechannel5";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Space Channel 5/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradio.live/radio/stations/spacechannel5/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Space Channel 5"):
+              os.makedirs("Downloaded music/Space Channel 5")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Space Channel 5/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Space Channel 5")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  evenMoreStations()
+
+def llbDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradio.live/radio/stations/lethalleagueblaze/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Lethal League Blaze")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("-------------------------------------")
+  print("/!\ NOTICE: All songs on this station are from the game Lethal League Blaze. Please support the original product!")
+  print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "lethalleagueblaze";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Lethal League Blaze/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradio.live/radio/stations/lethalleagueblaze/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Lethal League Blaze"):
+              os.makedirs("Downloaded music/Lethal League Blaze")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Lethal League Blaze/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Lethal League Blaze")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  evenMoreStations()
+
+def codyvondellDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradio.live/radio/stations/codyvondell/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Cody Vondell")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("-------------------------------------")
+  print("/!\ NOTICE: All songs on this station were made by Cody Vondell. Please support their music! https://codyvondell.bandcamp.com/")
+  print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "codyvondell";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Cody Vondell/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradio.live/radio/stations/codyvondell/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Cody Vondell"):
+              os.makedirs("Downloaded music/Cody Vondell")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Cody Vondell/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Cody Vondell")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  yetMoreStations()
+
+def sonicrushDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradiofuture.live/radio/stations/sonicrush/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Sonic Rush")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("-------------------------------------")
+  print("/!\ NOTICE: All songs on this station are from the game series Sonic Rush. Please support the original products!")
+  print("This station was removed from JSRL, and is instead being downloaded from a clone server at jetsetradiofuture.live.")
+  print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "sonicrush";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Sonic Rush/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradiofuture.live/radio/stations/sonicrush/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Sonic Rush"):
+              os.makedirs("Downloaded music/Sonic Rush")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Sonic Rush/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Sonic Rush")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  yetMoreStations()
+
+def olliolliworldDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradiofuture.live/radio/stations/olliolliworld/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: OlliOlli World")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("-------------------------------------")
+  print("/!\ NOTICE: All songs on this station are from the game OlliOlli World. Please support the original product!")
+  print("This station was removed from JSRL, and is instead being downloaded from a clone server at jetsetradiofuture.live.")
+  print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "olliolliworld";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/OlliOlli World/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradiofuture.live/radio/stations/olliolliworld/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/OlliOlli World"):
+              os.makedirs("Downloaded music/OlliOlli World")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/OlliOlli World/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: OlliOlli World")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  yetMoreStations()
+
+def tokyotofutureDL():
+  #--Get list of songs from JSRL--#
+  url = "https://jetsetradiofuture.live/radio/stations/tokyotofuture/~list.js"
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("You wanted to download songs from station: Sounds Of Tokyo-To Future")
+  print("This process will download all the songs from the station. This will take some time. Go grab a snack or read a book or something.")
+  print("If a download takes longer than a few minutes, please force-close the application and check your connection.")
+  print()
+  print("-------------------------------------")
+  print("/!\ NOTICE: All songs on this station were made by 2 Mello. Please support their music! https://2mellomakes.bandcamp.com/")
+  print("This station was removed from JSRL, and is instead being downloaded from a clone server at jetsetradiofuture.live.")
+  print("-------------------------------------")
+  print()
+  print("Getting list of songs to download...")
+  print()
+  with scraper.get(url) as file:
+    #--Make the file actually usable by JSRLoader--#
+    data = file.text
+    data = data.replace("//Choose a name for the station", '')
+    data = data.replace('stationName = "tokyotofuture";', '')
+    data = data.replace("//Add it to the array of stations", '')
+    data = data.replace("stationsArray[stationsArray.length] = stationName;", '')
+    data = data.replace("//Define an array for tracks", '')
+    data = data.replace('this[stationName+"_tracks"] = new Array();', '')
+    data = data.replace("//TRACKS", '')
+    data = data.replace("this[stationName+'_tracks'][this[stationName+'_tracks'].length] = ", '')
+    data = data.replace(";", '')
+    data = data.replace('"', '')
+    #--Save the file as data.txt--#
+    with open('data.txt', 'w') as f:
+      f.write(data)
+  #--Open data.txt--#
+  with open('data.txt', 'r') as data:
+    for x in list(data):
+      #--Make the file usable (again)--#
+      song = x.replace("\n", '')
+      #--Check if song name is blank--#
+      if not song == '':
+        #--Check if already downloaded--#
+        if not os.path.exists("Downloaded music/Sounds Of Tokyo-To Future/" + song + ".mp3"):
+          #--Download the song--#
+          print("Downloading " + song + "... Please be patient.")
+          print()
+          song = "https://jetsetradiofuture.live/radio/stations/tokyotofuture/" + song + ".mp3"
+          with scraper.get(song) as result:
+            song = x.replace("\n", '')
+            #--Check if our download directory exists, and if it doesn't, create it--#
+            if not os.path.exists("Downloaded music/"):
+              os.makedirs("Downloaded music/")
+            if not os.path.exists("Downloaded music/Sounds Of Tokyo-To Future"):
+              os.makedirs("Downloaded music/Sounds Of Tokyo-To Future")
+            #--Write the downloaded song to a file--#
+            with open("Downloaded music/Sounds Of Tokyo-To Future/" + song + '.mp3', 'wb') as end:
+              end.write(result.content)
+          #--Print success message--#
+          print("Successfully downloaded " + x)
+        #--Code to execute if song exists--#
+        else:
+          print("Skipped " + song + ": Already downloaded!")
+          print()
+      else:
+        pass
+  if os.path.exists("data.txt"):
+    os.remove("data.txt")
+  #--Print final success message--#
+  print("Successfully downloaded all songs from station: Sounds Of Tokyo-To Future")
+  print()
+  input("Please press ENTER to continue. ")
+  #--Go back to start--#
+  yetMoreStations()
 
 def about():
   clearScreen()
@@ -2935,9 +3739,17 @@ def evenMoreStations():
   print("3: Chiptunes")
   print("4: Retro Remix")
   print("5: Classical Remix")
-  print("6: BonafideBloom")
+  print("6: Darling's Domain (formerly known as BonafideBloom)")
   print("7: VeraFX")
   print("8: Snow-fi")
+  print("9: Turntablism")
+  print("10: Liquid")
+  print("11: Adrenaline")
+  print("12: Rain Vibes")
+  print("13: Bomb Rush Cyberfunk")
+  print("14: Space Channel 5")
+  print("15: Lethal League Blaze")
+  print("M: Yet more stations")
   print("B: Go back")
   print()
   print("A: About JSRLoader")
@@ -2962,6 +3774,24 @@ def evenMoreStations():
     veraFXDL()
   elif selection == '8':
     snowfiDL()
+  elif selection == '9':
+    turntablismDL()
+  elif selection == '10':
+    liquidDL()
+  elif selection == '11':
+    adrenalineDL()
+  elif selection == '12':
+    rainDL()
+  elif selection == '13':
+    brcDL()
+  elif selection == '14':
+    sc5DL()
+  elif selection == '15':
+    llbDL()
+  elif selection == 'm':
+    yetMoreStations()
+  elif selection == 'M':
+    yetMoreStations()
   elif selection == 'b':
     moreStations()
   elif selection == 'B':
@@ -2975,8 +3805,52 @@ def evenMoreStations():
   elif selection == 'E':
     exit()
   else:
-    moreStations()
+    evenMoreStations()
 
+def yetMoreStations():
+  #--Print introduction--#
+  clearScreen()
+  print()
+  print(appver)
+  print("-------------------------------------")
+  print()
+  print("Yet more stations:")
+  print("1: Cody Vondell")
+  print("2: Sonic Rush")
+  print("3: OlliOlli World")
+  print("4: Sounds Of Tokyo-To Future")
+  print("B: Go back")
+  print()
+  print("A: About JSRLoader")
+  print("E: Exit JSRLoader")
+  print()
+  print()
+  #--Ask the user to select a station to download--#
+  selection = input("Please enter the number that corresponds with your selection and press ENTER: ")
+  if selection == '1':
+    codyvondellDL()
+  elif selection == '2':
+    sonicrushDL()
+  elif selection == '3':
+    olliolliworldDL()
+  elif selection == '4':
+    tokyotofutureDL()
+  elif selection == 'b':
+    evenMoreStations()
+  elif selection == 'B':
+    evenMoreStations()
+  elif selection == 'a':
+    about()
+  elif selection == 'A':
+    about()
+  elif selection == 'e':
+    exit()
+  elif selection == 'E':
+    exit()
+  else:
+    yetMoreStations()
+
+    
 def TVpinned():
   clearScreen()
   print()
