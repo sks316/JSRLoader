@@ -1,6 +1,4 @@
-import urllib.request
-import requests
-import re
+import cloudscraper
 import xml.etree.ElementTree as ET
 import json
 import os
@@ -18,6 +16,8 @@ def clearScreen():
   else:
      _ = system('clear')
 
+scraper = cloudscraper.create_scraper()
+
 def classicDL():
   #--Get list of songs from JSRL--#
   url = "https://jetsetradio.live/radio/stations/classic/~list.js"
@@ -32,9 +32,9 @@ def classicDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "classic";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -61,7 +61,7 @@ def classicDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/classic/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -102,9 +102,9 @@ def futureDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "future";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -131,7 +131,7 @@ def futureDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/future/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -173,9 +173,9 @@ def ggsDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "ggs";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -202,7 +202,7 @@ def ggsDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/ggs/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -243,9 +243,9 @@ def bumpsDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("bumpsArray[bumpsArray.length] = ", '')
     data = data.replace(";", '')
     data = data.replace('"', '')
@@ -265,7 +265,7 @@ def bumpsDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/bumps/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -306,9 +306,9 @@ def poisonJamDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "poisonjam";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -335,7 +335,7 @@ def poisonJamDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/poisonjam/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -376,9 +376,9 @@ def noiseTanksDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "noisetanks";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -405,7 +405,7 @@ def noiseTanksDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/noisetanks/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -446,9 +446,9 @@ def loveShockersDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "loveshockers";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -475,7 +475,7 @@ def loveShockersDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/loveshockers/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -516,9 +516,9 @@ def rapid99DL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "rapid99";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -545,7 +545,7 @@ def rapid99DL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/rapid99/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -586,9 +586,9 @@ def immortalsDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "immortals";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -615,7 +615,7 @@ def immortalsDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/immortals/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -656,9 +656,9 @@ def doomRidersDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "doomriders";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -685,7 +685,7 @@ def doomRidersDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/doomriders/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -726,9 +726,9 @@ def goldenRhinosDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "goldenrhinos";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -755,7 +755,7 @@ def goldenRhinosDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/goldenrhinos/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -796,9 +796,9 @@ def summerDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace('if(systemMonth == "June" || systemMonth == "July" || systemMonth == "August"){', '')
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "summer";', '')
@@ -827,7 +827,7 @@ def summerDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/summer/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -868,9 +868,9 @@ def christmasDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace('if(systemMonth == "December" && systemDay < 27){', '')
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "christmas";', '')
@@ -899,7 +899,7 @@ def christmasDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/christmas/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -940,9 +940,9 @@ def halloweenDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace('if(systemMonth == "October"){', '')
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "halloween";', '')
@@ -971,7 +971,7 @@ def halloweenDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/halloween/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1017,9 +1017,9 @@ def memoriesOfTokyoToDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "memoriesoftokyoto";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1046,7 +1046,7 @@ def memoriesOfTokyoToDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradiofuture.live/radio/stations/memoriesoftokyoto/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1087,9 +1087,9 @@ def ultraRemixesDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "ultraremixes";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1116,7 +1116,7 @@ def ultraRemixesDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/ultraremixes/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1162,9 +1162,9 @@ def kfadDL():
   print("This station was removed from JSRL, and is instead being downloaded from a clone server at jetsetradiofuture.live.")
   print("-------------------------------------")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "siivagunner";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1191,7 +1191,7 @@ def kfadDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradiofuture.live/radio/stations/siivagunner/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1232,9 +1232,9 @@ def lofiDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "lofi";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1261,7 +1261,7 @@ def lofiDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/lofi/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1308,9 +1308,9 @@ def elaquentDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "elaquent";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1337,7 +1337,7 @@ def elaquentDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradiofuture.live/radio/stations/elaquent/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1380,9 +1380,9 @@ def olliekingDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "ollieking";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1409,7 +1409,7 @@ def olliekingDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/ollieking/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1455,9 +1455,9 @@ def toejamDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "toejamandearl";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1484,7 +1484,7 @@ def toejamDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/toejamandearl/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1529,9 +1529,9 @@ def crazyTaxiDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "crazytaxi";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1558,7 +1558,7 @@ def crazyTaxiDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/crazytaxi/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1604,9 +1604,9 @@ def hoverDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "hover";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1633,7 +1633,7 @@ def hoverDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/hover/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1678,9 +1678,9 @@ def butterfliesDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "butterflies";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1707,7 +1707,7 @@ def butterfliesDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/butterflies/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1748,9 +1748,9 @@ def revolutionDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "revolution";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1777,7 +1777,7 @@ def revolutionDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/revolution/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1818,9 +1818,9 @@ def endOfDaysDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "endofdays";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1847,7 +1847,7 @@ def endOfDaysDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/endofdays/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1888,9 +1888,9 @@ def garageDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "garage";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1917,7 +1917,7 @@ def garageDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/garage/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -1958,9 +1958,9 @@ def spaceDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "outerspace";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -1987,7 +1987,7 @@ def spaceDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/outerspace/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2028,9 +2028,9 @@ def ganjahDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "ganjah";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2057,7 +2057,7 @@ def ganjahDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/ganjah/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2098,9 +2098,9 @@ def chiptunesDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "chiptunes";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2127,7 +2127,7 @@ def chiptunesDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/chiptunes/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2168,9 +2168,9 @@ def retroRemixDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "retroremix";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2197,7 +2197,7 @@ def retroRemixDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/retroremix/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2238,9 +2238,9 @@ def classicalRemixDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "classical";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2267,7 +2267,7 @@ def classicalRemixDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/classical/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2312,9 +2312,9 @@ def bonafideBloomDL():
   print("/!\ NOTICE: All songs on this station were made by Bonafide Bloom. Please support their music! http://www.bonafidebloom.com/")
   print("-------------------------------------")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "bonafidebloom";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2341,7 +2341,7 @@ def bonafideBloomDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/bonafidebloom/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2386,9 +2386,9 @@ def veraFXDL():
   print("/!\ NOTICE: All songs on this station were made by VeraFX. Please support their music! https://verafx.bandcamp.com/")
   print("-------------------------------------")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "verafx";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2415,7 +2415,7 @@ def veraFXDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/verafx/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2456,9 +2456,9 @@ def snowfiDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace('if(systemMonth == "December" && systemDay < 27){', '')
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "snowfi";', '')
@@ -2486,7 +2486,7 @@ def snowfiDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/snowfi/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2531,9 +2531,9 @@ def mashradioDL():
   print("/!\ NOTICE: This station was removed from JSRL, and is instead being downloaded from a clone server at jetsetradiofuture.live.")
   print("-------------------------------------")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "jetmashradio";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2560,7 +2560,7 @@ def mashradioDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradiofuture.live/radio/stations/jetmashradio/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2605,9 +2605,9 @@ def djchidowDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "djchidow";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2634,7 +2634,7 @@ def djchidowDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradio.live/radio/stations/djchidow/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2680,9 +2680,9 @@ def futuregenDL():
   print()
   print("Getting list of songs to download...")
   print()
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--Make the file actually usable by JSRLoader--#
-    data = file.read().decode('utf-8')
+    data = file.text
     data = data.replace("//Choose a name for the station", '')
     data = data.replace('stationName = "futuregeneration";', '')
     data = data.replace("//Add it to the array of stations", '')
@@ -2709,7 +2709,7 @@ def futuregenDL():
           print("Downloading " + song + "... Please be patient.")
           print()
           song = "https://jetsetradiofuture.live/radio/stations/futuregeneration/" + song + ".mp3"
-          with requests.get(song) as result:
+          with scraper.get(song) as result:
             song = x.replace("\n", '')
             #--Check if our download directory exists, and if it doesn't, create it--#
             if not os.path.exists("Downloaded music/"):
@@ -2748,6 +2748,7 @@ def about():
   print("JSRLoader was made possible by:")
   print("PrincessLillie - Creating the application itself")
   print("JetSetRadio.live - They do provide the music...")
+  print("VeNoMouS - Cloudscraper, makes bypassing Cloudflare possible")
   print("All artists on JSRL - Well, they made the music!")
   print("All GitHub contributors - Adding their own flair to JSRLoader by making it better or fixing bugs")
   print("You, the user - Using this application, it puts a smile on my face :)")
@@ -2993,7 +2994,7 @@ def TVpinned():
     print()
     video = "https://jetsetradio.live/tv/APP/videoplayer/pinned/pinned.mp4"
     #--save video to disk--#
-    with requests.get(video) as result:
+    with scraper.get(video) as result:
 	 #--Check if our download directory exists, and if it doesn't, create it--#
       if not os.path.exists("Downloaded videos/"):
         os.makedirs("Downloaded videos/")
@@ -3029,9 +3030,9 @@ def TVch1():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3060,7 +3061,7 @@ def TVch1():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch1/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
@@ -3103,9 +3104,9 @@ def TVch2():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3134,7 +3135,7 @@ def TVch2():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch2/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
@@ -3177,9 +3178,9 @@ def TVch3():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3208,7 +3209,7 @@ def TVch3():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch3/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
@@ -3251,9 +3252,9 @@ def TVch4():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3282,7 +3283,7 @@ def TVch4():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch4/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
@@ -3325,9 +3326,9 @@ def TVch5():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3356,7 +3357,7 @@ def TVch5():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch5/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
@@ -3399,9 +3400,9 @@ def TVch6():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3430,7 +3431,7 @@ def TVch6():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch6/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
@@ -3473,9 +3474,9 @@ def TVch7():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3504,7 +3505,7 @@ def TVch7():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch7/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
@@ -3547,9 +3548,9 @@ def TVch8():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3578,7 +3579,7 @@ def TVch8():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch8/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
@@ -3621,9 +3622,9 @@ def TVch9():
   print("Getting list of videos to download...")
   print()
   #--download list of videos--#
-  with urllib.request.urlopen(url) as file:
+  with scraper.get(url) as file:
     #--make the XML usable--#
-    data = file.read().decode('utf-8')
+    data = file.text
 	 #--open videos.xml on disk and write downloaded data--#
     with open('videos.xml', 'w') as f:
       f.write(data)
@@ -3652,7 +3653,7 @@ def TVch9():
         print()
         video = "https://jetsetradio.live/tv/APP/videoplayer/ch9/" + x + ".mp4"
         #--save video to disk--#
-        with requests.get(video) as result:
+        with scraper.get(video) as result:
 		    #--Check if our download directory exists, and if it doesn't, create it--#
           if not os.path.exists("Downloaded videos/"):
             os.makedirs("Downloaded videos/")
